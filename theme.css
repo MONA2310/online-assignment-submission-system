@@ -1,0 +1,44 @@
+/* Default (light) theme */
+body {
+    background-color: #f0f0f0;
+    color: #222;
+    font-family: 'Arial', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.container {
+    max-width: 600px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+/* Dark theme */
+body.dark-theme {
+    background-color: #121212;
+    color: #f0f0f0;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #007BFF;
+    color: #fff;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;body {
+    background-color: #f0f0f0;
+    color: #222;
+    transition: all 0.3s ease;
+}
+
+body.dark-theme {
+    background-color: #121212;
+    color: #f0f0f0;
+}
+}

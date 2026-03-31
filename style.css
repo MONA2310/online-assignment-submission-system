@@ -1,0 +1,262 @@
+/* ===== Elegant Google Font ===== */
+@import url('https://fonts.googleapis.com/css2?family:Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    min-height:100vh;
+    padding:40px 20px;
+    color:#444;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ===== Main Container ===== */
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+/* ===== Soft Card Design ===== */
+.card{
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(10px);
+    padding:35px;
+    border-radius:20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+    margin-bottom:25px;
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+
+/* ===== Headings ===== */
+h2{
+    font-family:'Playfair Display', serif;
+    font-weight:600;
+    margin-bottom:25px;
+    color:#2c2c2c;
+}
+
+h3{
+    font-weight:500;
+    margin-bottom:8px;
+    color:#555;
+}
+
+/* ===== Elegant Dashboard Header ===== */
+.dashboard-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+/* ===== Assignment Box ===== */
+.assignment-box{
+    background:#fafafa;
+    padding:18px 20px;
+    border-radius:14px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+    transition:0.3s ease;
+    border:1px solid #f0f0f0;
+}
+
+.assignment-box:hover{
+    background:#f5f5f5;
+}
+
+/* ===== Inputs ===== */
+input, textarea, select{
+    width:100%;
+    padding:14px 15px;
+    margin:12px 0;
+    border-radius:12px;
+    border:1px solid #e5e5e5;
+    background:#fafafa;
+    font-size:14px;
+    transition:0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus{
+    border-color:#c8b6ff;
+    background:#fff;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(200,182,255,0.2);
+}
+
+/* ===== Buttons ===== */
+button, .btn{
+    background:#c8b6ff;
+    color:#fff;
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    font-size:14px;
+    cursor:pointer;
+    transition:0.3s ease;
+    text-decoration:none;
+    display:inline-block;
+}
+
+button:hover, .btn:hover{
+    background:#b197fc;
+    transform:translateY(-2px);
+}
+
+/* Secondary Button */
+.btn-secondary{
+    background:#eaeaea;
+    color:#555;
+}
+
+.btn-secondary:hover{
+    background:#dcdcdc;
+}
+
+/* Logout Button */
+.logout{
+    background:#ffcad4;
+    color:#7a3e48;
+}
+
+.logout:hover{
+    background:#f4acb7;
+}
+
+/* ===== Feedback Section ===== */
+.feedback-box{
+    background:#f9f7ff;
+    border-left:5px solid #c8b6ff;
+    padding:18px;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+/* ===== Links ===== */
+a{
+    text-decoration:none;
+    color:#9d4edd;
+    font-weight:500;
+}
+
+a:hover{
+    opacity:0.8;
+}
+
+/* ===== File Upload Styling ===== */
+input[type="file"]{
+    background:#fff;
+    border:1px dashed #ddd;
+    padding:20px;
+    cursor:pointer;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+
+    .assignment-box{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .dashboard-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+}
+
+/* ===== Dark Theme Overrides ===== */
+body.dark {
+    background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+    color: #ddd;
+}
+
+body.dark .card{
+    background: rgba(40,40,40,0.75);
+    color: #eee;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+body.dark .assignment-box{
+    background: #2a2a2a;
+    border:1px solid #444;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select{
+    background:#3a3a3a;
+    color:#eee;
+    border:1px solid #555;
+}
+
+body.dark input:focus,
+body.dark textarea:focus,
+body.dark select:focus{
+    background:#4a4a4a;
+    border-color:#c8b6ff;
+    box-shadow:0 0 0 3px rgba(200,182,255,0.2);
+}
+
+body.dark button,
+body.dark .btn{
+    background:#9d4edd;
+    color:#fff;
+}
+
+body.dark button:hover,
+body.dark .btn:hover{
+    background:#b197fc;
+}
+
+body.dark .btn-secondary{
+    background:#555;
+    color:#eee;
+}
+
+body.dark .btn-secondary:hover{
+    background:#666;
+}
+
+body.dark .logout{
+    background:#ff7997;
+    color:#fff;
+}
+
+body.dark .logout:hover{
+    background:#ff4c6d;
+}
+
+body.dark .feedback-box{
+    background:#2b2b2b;
+    border-left:5px solid #9d4edd;
+    color:#eee;
+}
+
+body.dark a{
+    color:#b197fc;
+}
+
+body.dark a:hover{
+    opacity:0.8;
+}
+
+body.dark input[type="file"]{
+    background:#3a3a3a;
+    border:1px dashed #666;
+    color:#eee;
+}

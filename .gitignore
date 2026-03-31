@@ -1,0 +1,56 @@
+# ========================
+# System Files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# XAMPP / Local Config
+# ========================
+config/db.php
+
+# (if you store credentials separately)
+.env
+
+# ========================
+# Uploads (user files)
+# ========================
+uploads/
+*.zip
+*.rar
+*.pdf
+*.docx
+*.pptx
+*.jpg
+*.png
+
+# ========================
+# Logs
+# ========================
+*.log
+
+# ========================
+# Cache / Temp
+# ========================
+cache/
+tmp/
+
+# ========================
+# IDE / Editor files
+# ========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# Node (if you ever add frontend tools)
+# ========================
+node_modules/
+dist/
+build/
+
+# ========================
+# OS Generated
+# ========================
+desktop.ini
